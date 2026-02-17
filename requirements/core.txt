@@ -1,0 +1,13 @@
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+jupyterlab
+scikit-learn
+sympy
+statsmodels
+openpyxl
+python-docx
+pywin32
+sqlalchemy

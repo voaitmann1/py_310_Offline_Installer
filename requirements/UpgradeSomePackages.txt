@@ -1,0 +1,47 @@
+C:\Users\user\AppData\Local\Programs\Python\Python310>python -m pip install --upgrade pip setuptools wheel packaging build
+Requirement already satisfied: pip in c:\users\user\appdata\local\programs\python\python310\lib\site-packages (22.3.1)
+Collecting pip
+  Downloading pip-26.0.1-py3-none-any.whl (1.8 MB)
+     ---------------------------------------- 1.8/1.8 MB 6.0 MB/s eta 0:00:00
+Requirement already satisfied: setuptools in c:\users\user\appdata\local\programs\python\python310\lib\site-packages (65.6.3)
+Collecting setuptools
+  Downloading setuptools-82.0.0-py3-none-any.whl (1.0 MB)
+     ---------------------------------------- 1.0/1.0 MB 7.9 MB/s eta 0:00:00
+Requirement already satisfied: wheel in c:\users\user\appdata\local\programs\python\python310\lib\site-packages (0.42.0)
+Collecting wheel
+  Downloading wheel-0.46.3-py3-none-any.whl (30 kB)
+Requirement already satisfied: packaging in c:\users\user\appdata\local\programs\python\python310\lib\site-packages (22.0)
+Collecting packaging
+  Downloading packaging-26.0-py3-none-any.whl (74 kB)
+     ---------------------------------------- 74.4/74.4 kB 2.1 MB/s eta 0:00:00
+Collecting build
+  Downloading build-1.4.0-py3-none-any.whl (24 kB)
+Requirement already satisfied: colorama in c:\users\user\appdata\local\programs\python\python310\lib\site-packages (from build) (0.4.6)
+Collecting tomli>=1.1.0
+  Downloading tomli-2.4.0-py3-none-any.whl (14 kB)
+Collecting pyproject_hooks
+  Downloading pyproject_hooks-1.2.0-py3-none-any.whl (10 kB)
+Installing collected packages: tomli, setuptools, pyproject_hooks, pip, packaging, wheel, build
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 65.6.3
+    Uninstalling setuptools-65.6.3:
+      Successfully uninstalled setuptools-65.6.3
+  Attempting uninstall: pip
+    Found existing installation: pip 22.3.1
+    Uninstalling pip-22.3.1:
+      Successfully uninstalled pip-22.3.1
+  WARNING: The scripts pip.exe, pip3.10.exe and pip3.exe are installed in 'C:\Users\user\AppData\Local\Programs\Python\Python310\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  Attempting uninstall: packaging
+    Found existing installation: packaging 22.0
+    Uninstalling packaging-22.0:
+      Successfully uninstalled packaging-22.0
+  Attempting uninstall: wheel
+    Found existing installation: wheel 0.42.0
+    Uninstalling wheel-0.42.0:
+      Successfully uninstalled wheel-0.42.0
+  WARNING: The script wheel.exe is installed in 'C:\Users\user\AppData\Local\Programs\Python\Python310\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script pyproject-build.exe is installed in 'C:\Users\user\AppData\Local\Programs\Python\Python310\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed build-1.4.0 packaging-26.0 pip-26.0.1 pyproject_hooks-1.2.0 setuptools-82.0.0 tomli-2.4.0 wheel-0.46.3

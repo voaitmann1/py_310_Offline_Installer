@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+flask
+django
+fastapi
+uvicorn
+aiohttp
+scrapy
+sqlalchemy

@@ -1,0 +1,7 @@
+pyserial
+paho-mqtt
+requests
+pyusb
+hidapi
+python-can
+zeroconf
